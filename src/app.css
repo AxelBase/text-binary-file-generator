@@ -1,0 +1,72 @@
+:root {
+    --brand-main: #1F3438;
+    --brand-light: #2a474d;
+    --brand-accent: #3ddec2;
+    --bg-soft: #f4f7f7;
+    --text-dark: #1a2a2d;
+    --transition-bubbly: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    background-color: var(--bg-soft);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    /* Prevent footer overlap */
+    padding-bottom: 80px; 
+}
+
+.smooth-scroll {
+    scroll-behavior: smooth;
+}
+
+/* Bubbly Card Styling */
+.card {
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(31, 52, 56, 0.08);
+    transition: var(--transition-bubbly);
+    background: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(31, 52, 56, 0.12);
+}
+
+/* Bubbly Buttons */
+.btn {
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: var(--transition-bubbly);
+}
+
+.btn-primary {
+    background-color: var(--brand-main);
+    border-color: var(--brand-main);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-light);
+    transform: scale(1.05);
+}
+
+/* Custom Textarea */
+textarea.form-control {
+    border-radius: 18px;
+    border: 2px solid #eee;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+textarea.form-control:focus {
+    border-color: var(--brand-main);
+    box-shadow: 0 0 0 0.25rem rgba(31, 52, 56, 0.1);
+}
+
+/* Navbar Enhancements */
+.custom-navbar {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(31, 52, 56, 0.05);
+}
